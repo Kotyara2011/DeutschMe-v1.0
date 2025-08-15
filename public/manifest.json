@@ -1,0 +1,9 @@
+{
+  "name": "DeutschMe PRO PLUS",
+  "short_name": "DeutschMe",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000",
+  "theme_color": "#000",
+  "icons": []
+}

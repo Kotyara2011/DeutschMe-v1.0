@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;background:#0b0b0b;color:#eee}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:linear-gradient(90deg,#000 0,#000 33%,#D00 33%,#D00 66%,#FFCC00 66%)}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700}.logo img{height:28px}
+.navbtn{margin:0 6px;padding:8px 12px;border:none;border-radius:10px;background:#111;color:#fff;cursor:pointer}.navbtn:hover{background:#222}
+#userbox{display:flex;gap:8px;align-items:center}main{max-width:1200px;margin:24px auto;padding:0 16px}
+.card{background:#121212;border:1px solid #222;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 2px 16px rgba(0,0,0,.35)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:#0f0f0f;border:1px solid #1f1f1f;border-radius:12px;padding:12px}
+.panel input,.panel textarea,select{width:100%;margin:6px 0;padding:10px;border-radius:10px;border:1px solid #333;background:#111;color:#eee}
+.panel button,button{padding:10px 14px;border:0;border-radius:10px;background:#FFCC00;color:#111;font-weight:700;cursor:pointer}
+.hidden{display:none}.stats{display:flex;gap:16px;flex-wrap:wrap}.stat{background:#0f0f0f;border:1px solid #1d1d1d;border-radius:12px;padding:12px;width:150px;text-align:center}.stat span{display:block;font-size:28px;font-weight:800}
+.modules,.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.module,.lesson{padding:12px;border:1px solid #1f1f1f;border-radius:12px;background:#0f0f0f}
+.badge{display:inline-block;background:#D00;color:#fff;padding:2px 8px;border-radius:999px;font-size:12px;margin-right:6px}.footer{max-width:1200px;margin:24px auto;padding:0 16px;opacity:.7}
+.row{display:flex;gap:8px;align-items:center}.chatbox{height:240px;overflow:auto;border:1px solid #222;border-radius:12px;padding:8px;background:#0e0e0e}.msg{margin:4px 0}.msg .u{font-weight:700;color:#FFCC00}
+.badges{display:flex;gap:8px;flex-wrap:wrap}.badges .badge{background:#333}@media (max-width:800px){.grid2{grid-template-columns:1fr}}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DeutschMe PRO PLUS</title>
+  <link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/styles.css">
+  <meta name="theme-color" content="#000000">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo"><img src="/logo.svg" alt="DeutschMe"><span>DeutschMe PRO PLUS</span></div>
+    <nav>
+      <button data-nav="dashboard" class="navbtn">Dashboard</button>
+      <button data-nav="courses" class="navbtn">Courses</button>
+      <button data-nav="review" class="navbtn">Review</button>
+      <button data-nav="exam" class="navbtn">Exam</button>
+      <button data-nav="dialogs" class="navbtn">Dialogs</button>
+      <button data-nav="forum" class="navbtn">Forum</button>
+      <button data-nav="chat" class="navbtn">Chat</button>
+      <button data-nav="admin" class="navbtn">Admin</button>
+      <button data-nav="settings" class="navbtn">Settings</button>
+    </nav>
+    <div id="userbox"></div>
+  </header>
+
+  <main id="app">
+    <section id="auth" class="card">
+      <h2 data-i18n="welcome_title">Welcome to DeutschMe PRO PLUS</h2>
+      <p data-i18n="welcome_sub">A1–C2, adaptive exams with reports, dialogs, PWA. Free. No subscriptions.</p>
+      <div class="grid2">
+        <form id="registerForm" class="panel">
+          <h3 data-i18n="create_account">Create account</h3>
+          <input name="email" type="email" placeholder="Email" required/>
+          <input name="username" placeholder="Username" required/>
+          <input name="password" type="password" placeholder="Password" required/>
+          <button>Register</button>
+        </form>
+        <form id="loginForm" class="panel">
+          <h3 data-i18n="login">Log in</h3>
+          <input name="email" type="email" placeholder="Email" required/>
+          <input name="password" type="password" placeholder="Password" required/>
+          <button>Login</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="dashboard" class="hidden"><div class="card">
+      <h2>Dashboard</h2>
+      <div class="stats">
+        <div class="stat"><span id="st-level">A1</span><small>Level</small></div>
+        <div class="stat"><span id="st-points">0</span><small>Points</small></div>
+        <div class="stat"><span id="st-streak">0</span><small>Streak</small></div>
+      </div>
+      <div class="grid2">
+        <div class="panel"><h3>Planner (next)</h3><ul id="planner"></ul></div>
+        <div class="panel"><h3>Leaderboard</h3><ol id="leaderboard"></ol></div>
+      </div>
+      <div class="panel"><h3>Your badges</h3><div id="badges" class="badges"></div></div>
+      <div class="panel"><h3>Recent exams</h3><div id="recent-exams"></div></div>
+    </div></section>
+
+    <section id="courses" class="hidden"><div class="card">
+      <h2>Courses</h2>
+      <div id="levels"></div>
+      <div id="modules" class="modules"></div>
+      <div id="lessons" class="lessons"></div>
+    </div></section>
+
+    <section id="review" class="hidden"><div class="card">
+      <h2>SRS & Speaking</h2>
+      <div class="row">
+        <input id="add-term" placeholder="Neues Wort..."/>
+        <input id="add-tr" placeholder="Перевод / Translation..."/>
+        <button id="add-term-btn">Add</button>
+      </div>
+      <div id="srs-queue"></div>
+      <div class="panel">
+        <h3>Pronunciation</h3>
+        <div class="row"><input id="speak-text" placeholder="Geben Sie den Satz ein..."><button id="rec-btn">🎤 Record & upload</button></div>
+        <div class="row"><button id="stt-btn">Start STT</button><span id="stt-out"></span></div>
+        <div class="row"><button id="score-btn">Score</button><span id="score-out"></span></div>
+      </div>
+    </div></section>
+
+    <section id="exam" class="hidden"><div class="card">
+      <h2>Exam</h2>
+      <div class="row">
+        <select id="exam-level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select>
+        <button id="start-exam">Start exam</button>
+      </div>
+      <div id="exam-box"></div>
+    </div></section>
+
+    <section id="dialogs" class="hidden"><div class="card">
+      <h2>Interactive Dialogs</h2>
+      <div id="dlg-list" class="modules"></div>
+      <div id="dlg-box"></div>
+    </div></section>
+
+    <section id="forum" class="hidden"><div class="card">
+      <h2>Forum</h2>
+      <form id="newThread" class="panel"><input name="title" placeholder="Thread title" required/><textarea name="body" placeholder="Write your post..." required></textarea><button>Post</button></form>
+      <div id="threads"></div>
+    </div></section>
+
+    <section id="chat" class="hidden"><div class="card">
+      <h2>Live Chat</h2>
+      <div class="row"><select id="chat-level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select><button id="join-chat">Join</button></div>
+      <div id="chat-box" class="chatbox"></div>
+      <div class="row"><input id="chat-input" placeholder="Type a message..."/><button id="chat-send">Send</button></div>
+    </div></section>
+
+    <section id="admin" class="hidden"><div class="card">
+      <h2>Admin</h2>
+      <div id="admin-note">Admin only. (Назначь себе роль 'admin' напрямую в БД для демо.)</div>
+      <div class="grid2">
+        <div class="panel"><h3>Lessons</h3><div id="admin-lessons"></div></div>
+        <div class="panel"><h3>Create exam item</h3>
+          <div class="row"><input id="ex-level" value="A1"><input id="ex-skill" value="grammar"></div>
+          <textarea id="ex-stem" placeholder="Stem"></textarea>
+          <textarea id="ex-choices" placeholder='["A","B","C","D"]'></textarea>
+          <input id="ex-correct" placeholder='[0]'><button id="ex-create">Create</button>
+        </div>
+      </div>
+    </div></section>
+
+    <section id="settings" class="hidden"><div class="card">
+      <h2>Settings</h2>
+      <div class="panel"><label><input type="checkbox" id="toggle-lb" checked/> Show leaderboard</label></div>
+      <div class="panel"><label>Interface language
+        <select id="ui-lang"><option value="en">English</option><option value="ru">Русский</option><option value="es">Español</option></select>
+      </label></div>
+    </div></section>
+  </main>
+
+  <footer class="footer"><small>© DeutschMe PRO PLUS — Free. No subscriptions.</small></footer>
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/app.js"></script>
+  <script>if("serviceWorker" in navigator){ navigator.serviceWorker.register("/sw.js"); }</script>
+</body>
+</html>

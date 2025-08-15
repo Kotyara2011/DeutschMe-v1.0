@@ -1,0 +1,74 @@
+[
+  {
+    "id": "resto_a2",
+    "level": "A2",
+    "title": "Im Restaurant",
+    "turns": [
+      {
+        "npc": "Kellner",
+        "text": "Guten Abend! Möchten Sie die Speisekarte?"
+      },
+      {
+        "user_choices": [
+          {
+            "text": "Ja, bitte.",
+            "next": 2,
+            "score": 2
+          },
+          {
+            "text": "Nein, ich bin ein Tisch.",
+            "next": 2,
+            "score": -2,
+            "tip": "Verwechseln Sie 'ein Tisch' nicht mit 'am Tisch'."
+          }
+        ]
+      },
+      {
+        "npc": "Kellner",
+        "text": "Was möchten Sie trinken?"
+      },
+      {
+        "user_input": {
+          "expect": "Ich nehme",
+          "tip": "Nutzen Sie 'Ich nehme ...' oder 'Für mich ...'"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hotel_b1",
+    "level": "B1",
+    "title": "Hotelreservierung",
+    "turns": [
+      {
+        "npc": "Rezeption",
+        "text": "Guten Tag! Wie kann ich Ihnen helfen?"
+      },
+      {
+        "user_choices": [
+          {
+            "text": "Ich möchte ein Zimmer reservieren.",
+            "next": 2,
+            "score": 2
+          },
+          {
+            "text": "Gib mir Zimmer jetzt.",
+            "next": 2,
+            "score": -1,
+            "tip": "Höflichkeit: 'Ich möchte...' oder 'Könnten Sie...'."
+          }
+        ]
+      },
+      {
+        "npc": "Rezeption",
+        "text": "Für wie viele Nächte?"
+      },
+      {
+        "user_input": {
+          "expect": "für",
+          "tip": "Antwort mit 'für X Nächte'."
+        }
+      }
+    ]
+  }
+]

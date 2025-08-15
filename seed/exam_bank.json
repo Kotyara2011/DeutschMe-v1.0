@@ -1,0 +1,5402 @@
+[
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "grammar",
+    "stem": "[A1 grammar] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "vocab",
+    "stem": "[A1 vocab] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "reading",
+    "stem": "[A1 reading] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "listening",
+    "stem": "[A1 listening] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "writing",
+    "stem": "[A1 writing] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A1",
+    "skill": "speaking",
+    "stem": "[A1 speaking] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "grammar",
+    "stem": "[A2 grammar] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "vocab",
+    "stem": "[A2 vocab] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "reading",
+    "stem": "[A2 reading] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "listening",
+    "stem": "[A2 listening] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "writing",
+    "stem": "[A2 writing] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "A2",
+    "skill": "speaking",
+    "stem": "[A2 speaking] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "grammar",
+    "stem": "[B1 grammar] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "vocab",
+    "stem": "[B1 vocab] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "reading",
+    "stem": "[B1 reading] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "listening",
+    "stem": "[B1 listening] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "writing",
+    "stem": "[B1 writing] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B1",
+    "skill": "speaking",
+    "stem": "[B1 speaking] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "grammar",
+    "stem": "[B2 grammar] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "vocab",
+    "stem": "[B2 vocab] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "reading",
+    "stem": "[B2 reading] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "listening",
+    "stem": "[B2 listening] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "writing",
+    "stem": "[B2 writing] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "B2",
+    "skill": "speaking",
+    "stem": "[B2 speaking] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "grammar",
+    "stem": "[C1 grammar] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "vocab",
+    "stem": "[C1 vocab] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "reading",
+    "stem": "[C1 reading] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "listening",
+    "stem": "[C1 listening] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "writing",
+    "stem": "[C1 writing] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C1",
+    "skill": "speaking",
+    "stem": "[C1 speaking] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "grammar",
+    "stem": "[C2 grammar] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "vocab",
+    "stem": "[C2 vocab] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "reading",
+    "stem": "[C2 reading] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "listening",
+    "stem": "[C2 listening] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "writing",
+    "stem": "[C2 writing] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 1: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 2: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 3: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 4: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 5: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 6: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 7: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 8: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      1
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 9: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "weight": 1
+  },
+  {
+    "level": "C2",
+    "skill": "speaking",
+    "stem": "[C2 speaking] Item 10: choose the best answer.",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "weight": 1
+  }
+]

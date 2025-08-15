@@ -1,0 +1,217 @@
+{
+  "A1": [
+    {
+      "title": "Basics",
+      "lessons": [
+        {
+          "title": "Alphabet & Greetings",
+          "theory_md": "Umlauts ä/ö/ü, Eszett ß. Begrüßungen.",
+          "vocab": [
+            {
+              "term": "Hallo",
+              "translation": "Hello"
+            },
+            {
+              "term": "Guten Tag",
+              "translation": "Good day"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "A1-1",
+              "type": "quiz",
+              "prompt": "Wähle Umlaut von 'ä'",
+              "choices": [
+                "ae",
+                "ä",
+                "a"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "id": "A1-2",
+              "type": "quiz",
+              "prompt": "Übersetze: Guten Tag",
+              "choices": [
+                "Good day",
+                "Good bye",
+                "Hello"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        },
+        {
+          "title": "Personal info",
+          "theory_md": "Ich heiße..., Ich komme aus..., Ich wohne in ...",
+          "vocab": [
+            {
+              "term": "heißen",
+              "translation": "to be named"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "A1-3",
+              "type": "quiz",
+              "prompt": "Ich ___ Anna.",
+              "choices": [
+                "heiße",
+                "heißt",
+                "heißen"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "title": "Daily life",
+      "lessons": [
+        {
+          "title": "Separable verbs",
+          "theory_md": "aufstehen, einkaufen, fernsehen...",
+          "vocab": [
+            {
+              "term": "aufstehen",
+              "translation": "to get up"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "A2-1",
+              "type": "quiz",
+              "prompt": "Ich ___ um 7 Uhr auf.",
+              "choices": [
+                "stehe",
+                "steht",
+                "stehen"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "title": "Travel",
+      "lessons": [
+        {
+          "title": "Hotel",
+          "theory_md": "Buchung, Reservierung, Schlüssel...",
+          "vocab": [
+            {
+              "term": "Reservierung",
+              "translation": "reservation"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "B1-1",
+              "type": "quiz",
+              "prompt": "Höfliche Bitte: ___ Sie mir helfen?",
+              "choices": [
+                "Können",
+                "Kannst",
+                "Könnt"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "title": "Complex clauses",
+      "lessons": [
+        {
+          "title": "Nebensätze",
+          "theory_md": "weil, obwohl, dass — Verb am Ende.",
+          "vocab": [
+            {
+              "term": "obwohl",
+              "translation": "although"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "B2-1",
+              "type": "quiz",
+              "prompt": "Wähle richtige Wortstellung nach 'weil'.",
+              "choices": [
+                "..., weil ich müde bin.",
+                "..., weil ich bin müde."
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "title": "Academic writing",
+      "lessons": [
+        {
+          "title": "Nominalstil",
+          "theory_md": "Substantivierungen, verdichteter Stil.",
+          "vocab": [
+            {
+              "term": "die Durchführung",
+              "translation": "implementation"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "C1-1",
+              "type": "quiz",
+              "prompt": "Paraphrasiere: Wir entschieden, das Projekt zu beenden.",
+              "choices": [
+                "Die Entscheidung zur Beendigung des Projekts.",
+                "Wir Entscheidung beenden."
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "title": "Nuances & idioms",
+      "lessons": [
+        {
+          "title": "Idioms",
+          "theory_md": "Redewendungen, Ironie, Registerwechsel.",
+          "vocab": [
+            {
+              "term": "umgangssprachlich",
+              "translation": "colloquial"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "C2-1",
+              "type": "quiz",
+              "prompt": "Bedeutung: 'um den heißen Brei herumreden'.",
+              "choices": [
+                "nicht direkt sprechen",
+                "heftig kritisieren"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

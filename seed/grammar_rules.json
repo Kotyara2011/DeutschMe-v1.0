@@ -1,0 +1,32 @@
+[
+  {
+    "pattern": "\\bweil\\s+\\w+\\s+\\w+\\b(?!.*\\b\\w+$)",
+    "flags": "i",
+    "tip": "Nach 'weil' steht das Verb am Satzende."
+  },
+  {
+    "pattern": "\\bzu\\s+der\\b",
+    "flags": "i",
+    "tip": "Kontraktionen: 'zu der' → 'zur', 'zu dem' → 'zum'."
+  },
+  {
+    "pattern": "\\b(die|der|das)\\s+\\w+\\s+schön\\b",
+    "flags": "i",
+    "tip": "Adjektivdeklination: 'das schöne Auto'."
+  },
+  {
+    "pattern": "\\bals wie\\b",
+    "flags": "i",
+    "tip": "Vergleich: 'größer als', nicht 'als wie'."
+  },
+  {
+    "pattern": "\\bwegen dem\\b",
+    "flags": "i",
+    "tip": "'wegen' steht mit Genitiv: 'wegen des Wetters'."
+  },
+  {
+    "pattern": "\\bich bin gegangen nach\\b",
+    "flags": "i",
+    "tip": "Mit Städten/Ländern: 'Ich bin nach Berlin gegangen' (ohne Artikel)."
+  }
+]
